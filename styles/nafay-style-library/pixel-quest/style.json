@@ -1,0 +1,12 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 14.0,
+ "demo_still": 6.6,
+ "family": "Retro",
+ "fonts": [
+  "400 24px \"Press Start 2P\""
+ ],
+ "has_aroll": false,
+ "id": "pixel-quest",
+ "title": "Pixel Quest"
+}

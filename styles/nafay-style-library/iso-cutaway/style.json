@@ -1,0 +1,14 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 15.0,
+ "demo_still": 8.4,
+ "family": "3D",
+ "fonts": [
+  "800 60px \"Bricolage Grotesque\"",
+  "600 30px \"Bricolage Grotesque\"",
+  "700 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "iso-cutaway",
+ "title": "Iso Cutaway"
+}

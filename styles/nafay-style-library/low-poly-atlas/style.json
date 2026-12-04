@@ -1,0 +1,15 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 15.0,
+ "demo_still": 10.9,
+ "family": "3D",
+ "fonts": [
+  "900 60px \"Playfair Display\"",
+  "italic 900 60px \"Playfair Display\"",
+  "700 30px \"Playfair Display\"",
+  "700 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "low-poly-atlas",
+ "title": "Low-Poly Atlas"
+}

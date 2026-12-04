@@ -1,0 +1,14 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 15.0,
+ "demo_still": 11.5,
+ "family": "3D",
+ "fonts": [
+  "400 60px Anton",
+  "700 22px \"JetBrains Mono\"",
+  "500 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "deep-layers",
+ "title": "Deep Layers"
+}

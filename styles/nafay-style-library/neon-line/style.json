@@ -1,0 +1,13 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 14.0,
+ "demo_still": 6.6,
+ "family": "Character Story",
+ "fonts": [
+  "700 60px Caveat",
+  "500 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "neon-line",
+ "title": "Neon Line"
+}

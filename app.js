@@ -10,6 +10,7 @@
   var modalVideo = document.getElementById('modal-video');
   var allSkills = [];
   var bySlug = {};
+  var currentSkillSlug = null;
 
   function landscapeClass(s) {
     return s.orientation === 'landscape' ? 'landscape' : '';
@@ -146,6 +147,31 @@
     });
     document.getElementById('modal-style').textContent = s.style || '';
     document.getElementById('modal-voice').textContent = s.voice || '';
+    // Skill: per-style folder (styles/<family_key>/<slug>/) with SKILL.md.
+    // The path is derived from family_key + slug, both already in
+    // skills.json, so no data change is needed. The fetched text is shown
+    // verbatim (textContent) so the modal always matches the file.
+    currentSkillSlug = s.slug;
+    var skillBase = 'styles/' + familyKey(s) + '/' + s.slug;
+    document.getElementById('modal-skill-github').href =
+      'https://github.com/HackerS-ALT/skills-showcase/tree/main/' + skillBase;
+    var skillDetails = document.getElementById('modal-skill-details');
+    var skillMd = document.getElementById('modal-skill-md');
+    skillDetails.open = false;
+    skillMd.textContent = 'Loading SKILL.md…';
+    fetch(skillBase + '/SKILL.md')
+      .then(function (r) {
+        if (!r.ok) throw new Error('SKILL.md not found (' + r.status + ')');
+        return r.text();
+      })
+      .then(function (t) {
+        if (currentSkillSlug !== s.slug) return; // a newer modal won
+        skillMd.textContent = t;
+      })
+      .catch(function () {
+        if (currentSkillSlug !== s.slug) return;
+        skillMd.textContent = 'SKILL.md could not be loaded here — open the style folder on GitHub instead.';
+      });
     var mediaSection = document.querySelector('.modal-media');
     var mediaPending = document.getElementById('modal-media-pending');
     var hasMedia = (s.stills && s.stills.length > 0) || !!s.video;
@@ -179,6 +205,11 @@
     modalVideo.removeAttribute('src');
     modalVideo.removeAttribute('poster');
     modalVideo.load();
+    currentSkillSlug = null;
+    var skillMd = document.getElementById('modal-skill-md');
+    if (skillMd) skillMd.textContent = '';
+    var skillDetails = document.getElementById('modal-skill-details');
+    if (skillDetails) skillDetails.open = false;
   }
 
   modal.querySelectorAll('[data-close]').forEach(function (el) {

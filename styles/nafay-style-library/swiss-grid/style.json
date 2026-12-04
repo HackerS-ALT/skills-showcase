@@ -1,0 +1,15 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 13.0,
+ "demo_still": 4.2,
+ "family": "Kinetic Type",
+ "fonts": [
+  "400 60px \"Archivo Black\"",
+  "900 40px Inter",
+  "700 20px Inter",
+  "500 20px Inter"
+ ],
+ "has_aroll": false,
+ "id": "swiss-grid",
+ "title": "Swiss Grid"
+}

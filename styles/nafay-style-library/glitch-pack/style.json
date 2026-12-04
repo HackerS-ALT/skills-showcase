@@ -1,0 +1,13 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 12.0,
+ "demo_still": 1.6,
+ "family": "Edit Overlay",
+ "fonts": [
+  "400 60px Anton",
+  "700 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "glitch-pack",
+ "title": "Glitch Pack"
+}

@@ -1,0 +1,15 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 13.0,
+ "demo_still": 3.6,
+ "family": "Edit Overlay",
+ "fonts": [
+  "400 60px \"Instrument Serif\"",
+  "italic 400 60px \"Instrument Serif\"",
+  "600 20px Inter",
+  "500 20px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "doc-cinema",
+ "title": "Doc Cinema"
+}

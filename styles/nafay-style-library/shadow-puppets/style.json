@@ -1,0 +1,14 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 15.0,
+ "demo_still": 7.4,
+ "family": "Character Story",
+ "fonts": [
+  "600 60px \"Cormorant Garamond\"",
+  "italic 600 60px \"Cormorant Garamond\"",
+  "600 20px Inter"
+ ],
+ "has_aroll": false,
+ "id": "shadow-puppets",
+ "title": "Shadow Puppets"
+}

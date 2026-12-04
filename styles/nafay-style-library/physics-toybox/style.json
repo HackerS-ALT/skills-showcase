@@ -1,0 +1,14 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 13.0,
+ "demo_still": 6.4,
+ "family": "3D",
+ "fonts": [
+  "400 60px \"Archivo Black\"",
+  "800 30px Inter",
+  "700 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "physics-toybox",
+ "title": "Physics Toybox"
+}

@@ -1,0 +1,13 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 14.0,
+ "demo_still": 10.5,
+ "family": "Retro",
+ "fonts": [
+  "700 30px \"JetBrains Mono\"",
+  "500 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "terminal",
+ "title": "Terminal"
+}

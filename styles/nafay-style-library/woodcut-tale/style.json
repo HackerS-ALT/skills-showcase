@@ -1,0 +1,14 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 15.0,
+ "demo_still": 6.4,
+ "family": "Character Story",
+ "fonts": [
+  "400 60px \"IM Fell English\"",
+  "italic 400 60px \"IM Fell English\"",
+  "400 40px \"IM Fell English SC\""
+ ],
+ "has_aroll": false,
+ "id": "woodcut-tale",
+ "title": "Woodcut Tale"
+}

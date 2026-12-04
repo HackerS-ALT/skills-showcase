@@ -1,0 +1,14 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 14.0,
+ "demo_still": 10.8,
+ "family": "Shorts Format",
+ "fonts": [
+  "400 60px Anton",
+  "800 30px Inter",
+  "700 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "top-5-countdown",
+ "title": "Top 5 Countdown"
+}

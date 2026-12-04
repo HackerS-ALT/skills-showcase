@@ -1,0 +1,13 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 14.0,
+ "demo_still": 11.0,
+ "family": "Shorts Format",
+ "fonts": [
+  "400 60px \"Archivo Black\"",
+  "800 30px Inter"
+ ],
+ "has_aroll": false,
+ "id": "tier-list",
+ "title": "Tier List"
+}

@@ -1,0 +1,15 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 13.0,
+ "demo_still": 4.4,
+ "family": "Shorts Format",
+ "fonts": [
+  "400 40px \"Archivo Black\"",
+  "900 40px Inter",
+  "800 30px Inter",
+  "600 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "breaking-desk",
+ "title": "Breaking Desk"
+}

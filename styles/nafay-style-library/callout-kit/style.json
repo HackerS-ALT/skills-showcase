@@ -1,0 +1,14 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 13.0,
+ "demo_still": 5.4,
+ "family": "Edit Overlay",
+ "fonts": [
+  "400 50px \"Permanent Marker\"",
+  "700 22px \"JetBrains Mono\"",
+  "800 26px Inter"
+ ],
+ "has_aroll": false,
+ "id": "callout-kit",
+ "title": "Callout Kit"
+}

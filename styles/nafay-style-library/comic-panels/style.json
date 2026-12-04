@@ -1,0 +1,12 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 14.0,
+ "demo_still": 7.2,
+ "family": "Illustrated",
+ "fonts": [
+  "400 60px Bangers"
+ ],
+ "has_aroll": false,
+ "id": "comic-panels",
+ "title": "Comic Panels"
+}

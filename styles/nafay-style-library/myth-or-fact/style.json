@@ -1,0 +1,15 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 14.0,
+ "demo_still": 4.2,
+ "family": "Shorts Format",
+ "fonts": [
+  "400 60px \"Archivo Black\"",
+  "800 40px Inter",
+  "700 30px Inter",
+  "400 60px Anton"
+ ],
+ "has_aroll": false,
+ "id": "myth-or-fact",
+ "title": "Myth or Fact"
+}

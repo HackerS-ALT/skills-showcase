@@ -1,0 +1,15 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 13.0,
+ "demo_still": 8.8,
+ "family": "Shorts Format",
+ "fonts": [
+  "400 60px \"Archivo Black\"",
+  "800 40px Inter",
+  "900 30px Inter",
+  "700 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "quiz-countdown",
+ "title": "Quiz Countdown"
+}
