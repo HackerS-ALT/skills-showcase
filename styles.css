@@ -447,3 +447,36 @@ a:hover { color: var(--pink); }
   }
   html { scroll-behavior: auto; }
 }
+
+/* Skill section (per-style folder: styles/<parent>/<slug>/SKILL.md).
+   Shown in the modal directly below Demo voice. */
+.skill-links { margin: var(--space-1) 0 var(--space-2); }
+.skill-links a { color: var(--on-dark); font-weight: 700; }
+.skill-links a:hover { color: var(--lime); }
+.skill-details { margin-top: var(--space-2); }
+.skill-details summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--on-dark);
+  padding: var(--space-2) var(--space-3);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-control);
+  display: inline-block;
+}
+.skill-details summary:hover { border-color: var(--lime); color: var(--lime); }
+.skill-details summary:focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
+.skill-md {
+  margin: var(--space-3) 0 0;
+  padding: var(--space-3) var(--space-4);
+  max-height: 50vh;
+  overflow: auto;
+  background: var(--paper);
+  color: var(--ink);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-media);
+  font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}

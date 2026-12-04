@@ -1,0 +1,13 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 12.5,
+ "demo_still": 4.3,
+ "family": "Edit Overlay",
+ "fonts": [
+  "400 60px Anton",
+  "800 24px Inter"
+ ],
+ "has_aroll": false,
+ "id": "punch-captions",
+ "title": "Punch Captions"
+}

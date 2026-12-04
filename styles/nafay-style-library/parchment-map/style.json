@@ -1,0 +1,15 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 15.0,
+ "demo_still": 6.6,
+ "family": "Illustrated",
+ "fonts": [
+  "900 60px \"Playfair Display\"",
+  "italic 900 60px \"Playfair Display\"",
+  "700 30px \"Playfair Display\"",
+  "400 26px \"Special Elite\""
+ ],
+ "has_aroll": false,
+ "id": "parchment-map",
+ "title": "Parchment Map"
+}

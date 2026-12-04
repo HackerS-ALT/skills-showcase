@@ -1,0 +1,14 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 13.0,
+ "demo_still": 8.4,
+ "family": "Shorts Format",
+ "fonts": [
+  "400 60px Anton",
+  "800 30px Inter",
+  "900 30px Inter"
+ ],
+ "has_aroll": false,
+ "id": "versus-split",
+ "title": "Versus Split"
+}

@@ -1,0 +1,15 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 15.0,
+ "demo_still": 12.0,
+ "family": "3D",
+ "fonts": [
+  "700 60px \"Space Grotesk\"",
+  "500 30px \"Space Grotesk\"",
+  "500 22px \"JetBrains Mono\"",
+  "700 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "cosmic-scale",
+ "title": "Cosmic Scale"
+}

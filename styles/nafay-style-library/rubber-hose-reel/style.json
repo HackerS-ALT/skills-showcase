@@ -1,0 +1,13 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 14.0,
+ "demo_still": 6.2,
+ "family": "Character Story",
+ "fonts": [
+  "400 60px Limelight",
+  "400 30px \"Special Elite\""
+ ],
+ "has_aroll": false,
+ "id": "rubber-hose-reel",
+ "title": "Rubber Hose Reel"
+}

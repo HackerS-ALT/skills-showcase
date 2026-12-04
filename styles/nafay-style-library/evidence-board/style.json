@@ -1,0 +1,14 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 15.0,
+ "demo_still": 11.8,
+ "family": "Illustrated",
+ "fonts": [
+  "400 40px \"Special Elite\"",
+  "700 40px Caveat",
+  "400 60px Anton"
+ ],
+ "has_aroll": false,
+ "id": "evidence-board",
+ "title": "Evidence Board"
+}

@@ -1,0 +1,14 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 14.0,
+ "demo_still": 6.6,
+ "family": "Shorts Format",
+ "fonts": [
+  "900 40px Inter",
+  "800 30px Inter",
+  "700 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "recipe-steps",
+ "title": "Recipe Steps"
+}

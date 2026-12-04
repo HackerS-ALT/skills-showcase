@@ -1,0 +1,14 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 13.0,
+ "demo_still": 3.6,
+ "family": "Shorts Format",
+ "fonts": [
+  "900 40px Inter",
+  "800 22px Inter",
+  "800 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "podcast-clip",
+ "title": "Podcast Clip"
+}

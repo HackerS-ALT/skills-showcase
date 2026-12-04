@@ -1,0 +1,15 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 13.0,
+ "demo_still": 6.4,
+ "family": "Data",
+ "fonts": [
+  "400 60px \"Archivo Black\"",
+  "800 30px Inter",
+  "500 26px Inter",
+  "700 20px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "isotype",
+ "title": "Isotype"
+}

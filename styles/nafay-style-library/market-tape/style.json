@@ -1,0 +1,15 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 14.0,
+ "demo_still": 7.0,
+ "family": "Data",
+ "fonts": [
+  "400 60px \"Archivo Black\"",
+  "800 30px Inter",
+  "500 24px Inter",
+  "700 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "market-tape",
+ "title": "Market Tape"
+}

@@ -1,0 +1,15 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 14.0,
+ "demo_still": 4.6,
+ "family": "3D",
+ "fonts": [
+  "900 60px Inter",
+  "800 40px Inter",
+  "500 28px Inter",
+  "700 22px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "glass-icons",
+ "title": "Glass Icons"
+}

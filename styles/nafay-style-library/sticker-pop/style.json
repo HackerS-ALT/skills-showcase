@@ -1,0 +1,13 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 13.0,
+ "demo_still": 5.8,
+ "family": "Edit Overlay",
+ "fonts": [
+  "700 40px Fredoka",
+  "700 40px Caveat"
+ ],
+ "has_aroll": false,
+ "id": "sticker-pop",
+ "title": "Sticker Pop"
+}

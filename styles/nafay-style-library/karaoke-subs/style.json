@@ -1,0 +1,12 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 11.5,
+ "demo_still": 3.4,
+ "family": "Edit Overlay",
+ "fonts": [
+  "800 40px Inter"
+ ],
+ "has_aroll": false,
+ "id": "karaoke-subs",
+ "title": "Karaoke Subs"
+}

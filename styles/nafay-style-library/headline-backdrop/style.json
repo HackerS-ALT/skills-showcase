@@ -1,0 +1,14 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 13.0,
+ "demo_still": 4.8,
+ "family": "Edit Overlay",
+ "fonts": [
+  "900 40px \"Playfair Display\"",
+  "700 40px \"Playfair Display\"",
+  "900 30px Inter"
+ ],
+ "has_aroll": false,
+ "id": "headline-backdrop",
+ "title": "Headline Backdrop"
+}

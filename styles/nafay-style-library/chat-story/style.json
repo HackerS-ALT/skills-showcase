@@ -1,0 +1,15 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 14.0,
+ "demo_still": 7.4,
+ "family": "Shorts Format",
+ "fonts": [
+  "500 30px Inter",
+  "700 30px Inter",
+  "800 30px Inter",
+  "700 18px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "chat-story",
+ "title": "Chat Story"
+}

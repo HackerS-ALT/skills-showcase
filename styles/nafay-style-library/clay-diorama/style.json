@@ -1,0 +1,15 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 15.0,
+ "demo_still": 8.7,
+ "family": "3D",
+ "fonts": [
+  "700 60px Fredoka",
+  "600 40px Fredoka",
+  "500 30px Fredoka",
+  "700 24px \"JetBrains Mono\""
+ ],
+ "has_aroll": false,
+ "id": "clay-diorama",
+ "title": "Clay Diorama"
+}

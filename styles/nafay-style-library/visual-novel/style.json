@@ -1,0 +1,13 @@
+{
+ "canvas": "720x1280",
+ "demo_duration": 14.0,
+ "demo_still": 10.3,
+ "family": "Character Story",
+ "fonts": [
+  "800 40px \"M PLUS Rounded 1c\"",
+  "500 30px \"M PLUS Rounded 1c\""
+ ],
+ "has_aroll": false,
+ "id": "visual-novel",
+ "title": "Visual Novel"
+}
